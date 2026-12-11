@@ -1,12 +1,12 @@
 # Research Bricks Branding
 
-An Agent Skill that describes how Research Bricks should communicate.
+Brand guidelines for Research Bricks.
 
-Research Bricks should make complex research easy to understand without losing scientific rigor. The [branding skill](researchbricks-branding/SKILL.md) helps people and AI agents write consistent website copy, product explanations, interface text, and documentation.
+Research Bricks should make complex research easy to understand without losing scientific rigor. The [messaging skill](messaging/SKILL.md) helps people and AI agents write consistent website copy, product explanations, interface text, and documentation.
 
 ## Use the skill
 
-Use the [researchbricks-branding](researchbricks-branding/) folder in an Agent Skills-compatible application. The communication guidelines are in its SKILL.md.
+Use the [messaging](messaging/) folder in an Agent Skills-compatible application. The communication guidelines are in its SKILL.md.
 
 ## Status
 

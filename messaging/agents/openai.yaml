@@ -1,4 +1,4 @@
 interface:
-  display_name: "Research Bricks Branding"
+  display_name: "Research Bricks Messaging"
   short_description: "Write clear, consistent Research Bricks communication"
   default_prompt: "Write or review this communication in the Research Bricks voice."

@@ -1,9 +1,9 @@
 ---
-name: researchbricks-branding
+name: messaging
 description: Write, review, or rewrite communication for Research Bricks, including website copy, interface text, onboarding, product explanations, announcements, and GitHub documentation. Apply the Research Bricks positioning, voice, product terminology, and principles for making complex research and technology easy to understand without losing accuracy. Use this skill for Research Bricks communication, not as the brand of independent standards or research skills.
 ---
 
-# Research Bricks communication
+# Research Bricks messaging
 
 ## Core idea
 
