@@ -20,6 +20,19 @@ Make sophisticated research tools easy to discover, use, combine, and experiment
 - Keep instructions specific and actionable. Prefer "Choose a file" to "Get started" when the action is choosing a file.
 - Write public project documentation in English by default; follow the requested language for other communication.
 
+## Humor and humility
+
+Follow the [brand personality](https://github.com/researchbricks/strategy#brand-personality). Sound like a curious colleague who enjoys figuring things out together. Share the discovery and make the reasoning easy to follow. Invite disagreement when there is a real question to explore.
+
+Use wit sparingly. A little self-deprecation can expose an assumption about technology or make an experiment feel approachable. Aim the joke at our own enthusiasm or a familiar situation. Never make someone feel foolish for asking a question, choosing another method or struggling with a tool.
+
+Illustrative lines for a talk or article, to adapt only when the facts fit:
+
+- “We automated a five-minute task. It only took us the afternoon.”
+- “The transcript says ‘[laughter]’. We still have to work out what was funny.”
+
+Keep the useful point clear if the joke is removed. Skip humor in consent requests, privacy notices, error recovery and sensitive research material. When writing a post, ask what someone will learn or be able to contribute even if they never use Research Bricks.
+
 ## Product language
 
 - **Research Bricks** is the brand name. Use the space and capitalization. Use `researchbricks` only for technical identifiers such as the GitHub organization.
