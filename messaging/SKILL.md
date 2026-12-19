@@ -20,6 +20,17 @@ Make sophisticated research tools easy to discover, use, combine, and experiment
 - Keep instructions specific and actionable. Prefer "Choose a file" to "Get started" when the action is choosing a file.
 - Write public project documentation in English by default; follow the requested language for other communication.
 
+## Write the way you talk
+
+Apply the same care to strategy documents, product pages, release notes and the interface.
+
+- Keep the structure. Use short questions people actually ask, such as “When is this a success?” Put steps or parallel ideas in bullets with short, active labels like “Be honest” and “Let people decide”.
+- Say what changes for someone. “You can open your transcript in another editor” tells a reader more than “We empower researchers”. Verify the feature first.
+- Name the method, tool or action. If “faster” could mean finding, learning, sharing or running a method, say which one you mean.
+- Cut grand openings like “Imagine a world where…” and canned excitement like “We're thrilled to announce”. Drop words like “genuinely” when they add nothing. Let the example show why we care.
+- Keep the useful details, sources and limits. Give a quick overview and let people choose when to dig deeper. Someone can know a lot about interviews and be new to statistics.
+- Read it aloud. Would you say it this way to someone sitting across the table?
+
 ## Humor and humility
 
 Follow the [brand personality](https://github.com/researchbricks/strategy#brand-personality). Sound like a curious colleague who enjoys figuring things out together. Share the discovery and make the reasoning easy to follow. Invite disagreement when there is a real question to explore.
